@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="WorkflowDb"
+         connectionString="Server=localhost;Database=WorkflowStarterDb;Integrated Security=True;TrustServerCertificate=True;"
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+  <appSettings>
+    <add key="N8nWebhookUrl" value="http://localhost:5678/webhook/document-triage" />
+    <add key="WebhookSharedSecret" value="replace-with-random-secret" />
+  </appSettings>
+</configuration>
